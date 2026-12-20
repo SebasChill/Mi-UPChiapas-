@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "updatedAt": "2027-01-05",
+  "spots": [
+    {
+      "id": "chilaquiles_up",
+      "name": "Chilaquiles de al lado",
+      "category": "Chilaquiles",
+      "tagline": "Chilaquiles con agua incluida a precio estudiantil",
+      "locationHint": "Junto a Doña Adelita • Con mesitas afuera",
+      "distanceMinutes": 3,
+      "hasSeating": true,
+      "schedule": "Lun–Vie • 8:30 AM – 3:00 PM",
+      "paymentMethods": ["Efectivo", "Transferencia", "Terminal ocasional"],
+      "whatsappPhone": "9610000000",
+      "whatsappEnabled": true,
+      "menuItems": [
+        {
+          "id": "ch_combo",
+          "name": "Chilaquiles + Agua incluida",
+          "description": "Orden completa con vaso de agua fresca",
+          "price": 55,
+          "available": true,
+          "tag": "Favorito UP"
+        }
+      ]
+    }
+  ]
+}
