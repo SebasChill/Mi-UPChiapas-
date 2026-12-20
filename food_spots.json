@@ -1,19 +1,50 @@
 {
-  "version": 1,
-  "updatedAt": "2027-01-05",
+  "version": 2,
+  "updatedAt": "2026-12-19",
   "spots": [
+    {
+      "id": "dona_adelita",
+      "name": "Doña Adelita",
+      "category": "Comida Corrida",
+      "tagline": "Comida casera económica justo frente a la entrada",
+      "locationHint": "Cruzando carretera 133, al lado de Megacopy",
+      "distanceMinutes": 2,
+      "hasSeating": true,
+      "schedule": "Lun–Vie • 8:00 AM – 3:30 PM",
+      "paymentMethods": ["Efectivo", "Transferencia"],
+      "whatsappPhone": "",
+      "whatsappEnabled": false,
+      "menuItems": [
+        {
+          "id": "adelita_comida",
+          "name": "Comida del día",
+          "description": "Guisado del día con guarnición y tortillas",
+          "price": 60,
+          "available": true,
+          "tag": "Clásico UP"
+        },
+        {
+          "id": "adelita_antojito",
+          "name": "Desayuno / Antojitos",
+          "description": "Opciones rápidas entre clases",
+          "price": 40,
+          "available": true,
+          "tag": ""
+        }
+      ]
+    },
     {
       "id": "chilaquiles_up",
       "name": "Chilaquiles de al lado",
       "category": "Chilaquiles",
       "tagline": "Chilaquiles con agua incluida a precio estudiantil",
-      "locationHint": "Junto a Doña Adelita • Con mesitas afuera",
-      "distanceMinutes": 6,
+      "locationHint": "Cruzando carretera 133, junto a Doña Adelita",
+      "distanceMinutes": 2,
       "hasSeating": true,
       "schedule": "Lun–Vie • 8:30 AM – 3:00 PM",
-      "paymentMethods": ["Efectivo", "Transferencia", "Terminal ocasional"],
-      "whatsappPhone": "9610000000",
-      "whatsappEnabled": true,
+      "paymentMethods": ["Efectivo", "Transferencia"],
+      "whatsappPhone": "",
+      "whatsappEnabled": false,
       "menuItems": [
         {
           "id": "ch_combo",
@@ -22,6 +53,106 @@
           "price": 55,
           "available": true,
           "tag": "Favorito UP"
+        }
+      ]
+    },
+    {
+      "id": "senoras_pozol",
+      "name": "Señoras del Pozol",
+      "category": "Bebidas y Snacks",
+      "tagline": "Pozol frío de cacao o blanco para el calor de Suchiapa",
+      "locationHint": "Banqueta de la entrada, entre mototaxis y parada de combis",
+      "distanceMinutes": 1,
+      "hasSeating": false,
+      "schedule": "Lun–Vie • 9:00 AM – 2:30 PM",
+      "paymentMethods": ["Efectivo"],
+      "whatsappPhone": "",
+      "whatsappEnabled": false,
+      "menuItems": [
+        {
+          "id": "pozol_chico",
+          "name": "Pozol de cacao",
+          "description": "Vaso bien frío (cacao o blanco)",
+          "price": 25,
+          "available": true,
+          "tag": "Refrescante"
+        },
+        {
+          "id": "pozol_grande",
+          "name": "Pozol grande",
+          "description": "Para aguantar el bloque de laboratorios",
+          "price": 35,
+          "available": true,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "id": "upitacos",
+      "name": "UPiTACOS",
+      "category": "Tacos y Antojitos",
+      "tagline": "Tacos y antojitos rápidos cruzando la entrada",
+      "locationHint": "Cruzando carretera 133, a un costado de Doña Adelita",
+      "distanceMinutes": 3,
+      "hasSeating": true,
+      "schedule": "Lun–Vie • Horario por confirmar",
+      "paymentMethods": ["Efectivo"],
+      "whatsappPhone": "",
+      "whatsappEnabled": false,
+      "menuItems": [
+        {
+          "id": "upitacos_orden",
+          "name": "Orden de tacos",
+          "description": "Precio y menú por confirmar en regreso a clases",
+          "price": 45,
+          "available": true,
+          "tag": "Por confirmar"
+        }
+      ]
+    },
+    {
+      "id": "cafe_up",
+      "name": "Café UP",
+      "category": "Cafetería",
+      "tagline": "Café, bebidas y snacks cerca de la entrada",
+      "locationHint": "Cruzando carretera 133, junto a UPiTACOS",
+      "distanceMinutes": 3,
+      "hasSeating": true,
+      "schedule": "Lun–Vie • Horario por confirmar",
+      "paymentMethods": ["Efectivo", "Transferencia"],
+      "whatsappPhone": "",
+      "whatsappEnabled": false,
+      "menuItems": [
+        {
+          "id": "cafe_up_bebida",
+          "name": "Café / Bebida fría",
+          "description": "Menú detallado por confirmar en enero",
+          "price": 35,
+          "available": true,
+          "tag": "Por confirmar"
+        }
+      ]
+    },
+    {
+      "id": "perla_negra",
+      "name": "Restaurante El Perla Negra",
+      "category": "Restaurante",
+      "tagline": "Opción para comer con calma cuando tienes horas libres",
+      "locationHint": "Cruzando carretera 133, ligeramente al sureste de la entrada",
+      "distanceMinutes": 4,
+      "hasSeating": true,
+      "schedule": "Lun–Vie • Horario por confirmar",
+      "paymentMethods": ["Efectivo"],
+      "whatsappPhone": "",
+      "whatsappEnabled": false,
+      "menuItems": [
+        {
+          "id": "perla_platillo",
+          "name": "Platillo del día",
+          "description": "Menú y precios por confirmar en regreso a clases",
+          "price": 75,
+          "available": true,
+          "tag": "Por confirmar"
         }
       ]
     }
