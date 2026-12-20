@@ -1,7 +1,226 @@
 {
-  "roomCode": "A20-UD2",
-  "buildingCode": "UD2",
-  "floor": "Planta Baja",
-  "reference": "Entrando por el pasillo principal, a mano izquierda.",
-  "verified": true
+  "version": 2,
+  "updatedAt": "2026-12-19",
+  "buildings": [
+    {
+      "id": "ud1",
+      "code": "UD1",
+      "name": "Unidad de Docencia 1 (UD1)",
+      "category": "Aulas",
+      "x": 0.11,
+      "y": 0.12,
+      "width": 0.19,
+      "height": 0.12,
+      "floors": ["Planta Baja", "Planta Alta"],
+      "description": "Edificio de techo terracota al fondo izquierdo, justo arriba del estacionamiento solar y el pasillo curvo.",
+      "services": ["Aulas", "Cubículos docentes", "Sanitarios"]
+    },
+    {
+      "id": "ud2",
+      "code": "UD2",
+      "name": "Unidad de Docencia 2 (UD2)",
+      "category": "Aulas",
+      "x": 0.38,
+      "y": 0.13,
+      "width": 0.18,
+      "height": 0.13,
+      "floors": ["Planta Baja", "Planta Alta"],
+      "description": "Edificio de techo terracota en la parte superior central, a la derecha de UD1 y directamente arriba de UD3.",
+      "services": ["Aulas", "Espacios académicos"]
+    },
+    {
+      "id": "ud3",
+      "code": "UD3",
+      "name": "Unidad de Docencia 3 (UD3)",
+      "category": "Aulas",
+      "x": 0.43,
+      "y": 0.31,
+      "width": 0.16,
+      "height": 0.13,
+      "floors": ["Planta Baja", "Planta Alta"],
+      "description": "Edificio central de techo gris con domo al centro, justo debajo de UD2 y a la derecha de LT1 (no confundir con el pin erróneo de Google Maps en la entrada).",
+      "services": ["Aulas", "Coordinación de Tecnologías"]
+    },
+    {
+      "id": "ud4",
+      "code": "UD4",
+      "name": "Unidad de Docencia 4 (UD4)",
+      "category": "Aulas",
+      "x": 0.78,
+      "y": 0.38,
+      "width": 0.14,
+      "height": 0.14,
+      "floors": ["Planta Baja", "Planta Alta"],
+      "description": "Edificio de techo terracota con domo azul en la zona este del campus, pasando LT2 y Biblioteca, junto a su anexo.",
+      "services": ["Aulas", "Anexo contiguo"]
+    },
+    {
+      "id": "lt1",
+      "code": "LT1",
+      "name": "Laboratorio y Talleres 1 (LT1)",
+      "category": "Laboratorios",
+      "x": 0.29,
+      "y": 0.35,
+      "width": 0.13,
+      "height": 0.16,
+      "floors": ["Planta Baja", "Planta Alta"],
+      "description": "Inconfundible edificio semicircular (media luna) frente a la explanada principal, entre Papelería UP y UD3.",
+      "services": ["Laboratorios", "Talleres", "Acceso directo desde explanada"]
+    },
+    {
+      "id": "lt2",
+      "code": "LT2",
+      "name": "LT2 • Taller de Mecatrónica / Manufactura",
+      "category": "Laboratorios",
+      "x": 0.61,
+      "y": 0.27,
+      "width": 0.14,
+      "height": 0.22,
+      "floors": ["Planta Baja", "Planta Alta"],
+      "description": "Edificio amplio de varias naves a la derecha de UD3 y directamente arriba de la Biblioteca.",
+      "services": ["Taller de Mecatrónica", "Taller de Manufactura", "Laboratorios pesados"]
+    },
+    {
+      "id": "biblioteca",
+      "code": "BIB",
+      "name": "Biblioteca UPChiapas",
+      "category": "Servicios",
+      "x": 0.58,
+      "y": 0.54,
+      "width": 0.15,
+      "height": 0.14,
+      "floors": ["Planta Baja", "Planta Alta"],
+      "description": "Ubicada al sur de LT2 y al sureste de UD3, ideal para estudiar entre clases.",
+      "services": ["Préstamo de libros", "Salas de estudio", "Equipos de cómputo", "WiFi institucional"]
+    },
+    {
+      "id": "papeleria",
+      "code": "PAP",
+      "name": "Papelería UP y Velaria",
+      "category": "Servicios",
+      "x": 0.19,
+      "y": 0.35,
+      "width": 0.09,
+      "height": 0.14,
+      "floors": ["Planta Baja"],
+      "description": "Zona con lonas blancas (velaria) y papelería interna, entrando por el pasillo principal justo a la izquierda de LT1.",
+      "services": ["Impresiones y copias", "Útiles escolares", "Zona con sombra"]
+    },
+    {
+      "id": "parking",
+      "code": "EST",
+      "name": "Estacionamiento Solar UPChiapas",
+      "category": "Servicios",
+      "x": 0.04,
+      "y": 0.30,
+      "width": 0.13,
+      "height": 0.25,
+      "floors": ["Exterior"],
+      "description": "Estacionamiento techado con paneles solares a mano izquierda al entrar al campus, camino hacia UD1.",
+      "services": ["Estacionamiento techado", "Acceso peatonal a pasillos"]
+    },
+    {
+      "id": "explanada",
+      "code": "EXP",
+      "name": "Explanada, Pasillos y Letras UP",
+      "category": "Servicios",
+      "x": 0.22,
+      "y": 0.53,
+      "width": 0.18,
+      "height": 0.12,
+      "floors": ["Exterior"],
+      "description": "Corredor principal desde la entrada: pasa junto a las letras UP y conecta directo con Papelería, LT1, UD1 y UD2.",
+      "services": ["Letras UP", "Pasillo principal a UD1/UD2", "Punto de encuentro"]
+    },
+    {
+      "id": "canchas",
+      "code": "FUT7",
+      "name": "Fútbol 7 y Área Deportiva",
+      "category": "Deportes",
+      "x": 0.84,
+      "y": 0.58,
+      "width": 0.12,
+      "height": 0.16,
+      "floors": ["Exterior"],
+      "description": "Cancha de Fútbol 7 y techado deportivo en el extremo sureste del campus, pasando UD4.",
+      "services": ["Cancha de Fútbol 7", "Domo deportivo", "Actividades extracurriculares"]
+    },
+    {
+      "id": "acceso",
+      "code": "ACC",
+      "name": "Acceso Principal, Combis, Mototaxis y Pozol",
+      "category": "Transporte",
+      "x": 0.10,
+      "y": 0.68,
+      "width": 0.26,
+      "height": 0.11,
+      "floors": ["Exterior"],
+      "description": "Entrada sobre carretera 133. Afuera están la parada de mototaxis (izq.), las señoras del pozol (centro) y la parada de combis (der.).",
+      "services": ["Parada de mototaxis", "Señoras del pozol", "Parada de combis a Tuxtla", "Caseta de acceso"]
+    },
+    {
+      "id": "comida_externa",
+      "code": "EXT",
+      "name": "Zona Externa (Doña Adelita, Megacopy y más)",
+      "category": "Comida",
+      "x": 0.16,
+      "y": 0.84,
+      "width": 0.32,
+      "height": 0.11,
+      "floors": ["Exterior"],
+      "description": "Cruzando la carretera 133 frente a la entrada (junto a calle Cancún): copias, desayunos y comida económica.",
+      "services": ["Megacopy", "Doña Adelita", "Chilaquiles", "UPiTACOS", "Café UP", "El Perla Negra"]
+    }
+  ],
+  "rooms": [
+    {
+      "roomCode": "A215-UD1",
+      "buildingCode": "UD1",
+      "floor": "Planta Alta",
+      "reference": "Subiendo las escaleras de UD1, pasillo superior.",
+      "verified": true
+    }
+  ],
+  "guideSections": [
+    {
+      "id": "lt1_vs_lt2",
+      "title": "LT1 vs LT2: cómo distinguirlos en 5 segundos",
+      "summary": "Son imposibles de confundir por su forma y ubicación.",
+      "bullets": [
+        "LT1 es el edificio semicircular (en forma de media luna) justo frente a la explanada, pegado a Papelería UP.",
+        "LT2 es el edificio grande de varias naves (Taller de Mecatrónica y Manufactura), ubicado a la derecha de UD3 y arriba de Biblioteca.",
+        "Revisa siempre al final del código en tu horario si termina en -LT1 o -LT2 antes de salir corriendo."
+      ]
+    },
+    {
+      "id": "pasillos_y_ud3",
+      "title": "Cómo moverte desde la entrada (y ojo con UD3 en Maps)",
+      "summary": "Ruta rápida entrando desde las combis o mototaxis.",
+      "bullets": [
+        "Desde la entrada sigue el pasillo principal pasando las letras UP: a la izquierda te lleva a UD1 y por el corredor curvo conectas directo a UD2.",
+        "Ojo: Google Maps muestra un pin equivocado de UD3 en la entrada; el UD3 real está adentro del campus, justo debajo de UD2 y a la derecha de LT1.",
+        "UD4 y la cancha de Fútbol 7 están en el extremo derecho, pasando LT2 y Biblioteca."
+      ]
+    },
+    {
+      "id": "transporte_y_copias",
+      "title": "Transporte, copias y comida afuera del campus",
+      "summary": "Todo lo esencial justo en la salida sobre carretera 133.",
+      "bullets": [
+        "En la banqueta de la entrada tienes la parada de mototaxis hacia Suchiapa, las señoras del pozol y la parada de combis hacia Tuxtla.",
+        "Si necesitas imprimir antes de entrar, tienes Papelería UP adentro (junto a la velaria) y Megacopy cruzando la carretera en esquina de calle Cancún.",
+        "Cruzando justo frente a la entrada están Doña Adelita, los chilaquiles, UPiTACOS, Café UP y más adelante El Perla Negra."
+      ]
+    },
+    {
+      "id": "sistema_unidades",
+      "title": "Preuniversitario y Nuevo Ingreso: tips rápidos",
+      "summary": "Lo básico para arrancar el cuatrimestre sin contratiempos.",
+      "bullets": [
+        "En cuanto te entreguen tu matrícula y clave, conéctalas en la pestaña Portal para descargar tu horario y llevarlo offline.",
+        "Cada materia se evalúa por unidades (mínimo 70 por unidad para aprobar sin recuperación).",
+        "Usa el Simulador en Calificaciones para calcular qué nota necesitas antes del cierre de unidad."
+      ]
+    }
+  ]
 }
